@@ -19,3 +19,14 @@ other Example : 28, 496, 8128
 """
 
 # !----------------------------------------------------
+n = int(input("Enter a Number :"))
+
+total = 0
+for i in range(1,n):
+    if n % i == 0:
+        total += i
+
+if n > 1 and total == n:
+    print("Prefect Number")
+else:
+    print("Not a Prefect Number")
